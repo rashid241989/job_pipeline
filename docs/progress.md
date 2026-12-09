@@ -16,3 +16,10 @@
 - Created public GitHub repo job_pipeline and pushed main (github.com/rashid241989/job_pipeline)
 - Phase 1 complete
 - Next: Phase 2, explore the Kaggle dataset
+
+## 2026-12-09 - Phase 2 started
+
+- Dataset: jobvetta/global-direct-employer-job-postings-25k-sample (Kaggle)
+- Licence CC BY-NC 4.0, 74.8 MB, CSV + Parquet, 94 columns
+- Jobvetta API covers India only, 50 calls/day free (early access)
+- Next: download the file into data/raw and load it with pandas
