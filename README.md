@@ -4,6 +4,8 @@ An end-to-end data engineering pipeline built on job-postings data.
 It ingests a Kaggle dataset and a live API, lands the raw data,
 cleans and models it, and loads it into DuckDB for analysis.
 
+# "Status: in progress, currently Phase 2 (exploring the Kaggle dataset)."
+
 ## How the data flows
 
 Source (Kaggle file, API, later Postgres) → Bronze → Silver → Gold
